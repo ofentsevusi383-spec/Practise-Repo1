@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Our Team</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: #f8f9fa;
+        margin: 0;
+      }
+
+      .team-header {
+        padding: 60px 0;
+        background: #fff;
+        margin-bottom: 40px;
+        border-bottom: 1px solid #dee2e6;
+        text-align: center;
+      }
+
+      .quote-container {
+        min-height: 80px;
+      }
+
+      /* Initial card state for animation */
+      .card {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+          transform 0.5s ease,
+          opacity 0.5s ease,
+          box-shadow 0.4s ease;
+        cursor: pointer;
+      }
+
+      /* Card hover state */
+      .card:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      }
+
+      /* Optional: title color animation on hover */
+      .card:hover .card-title {
+        color: #0d6efd; /* Bootstrap primary */
+      }
+
+      /* Optional: subtle border accent on hover */
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 0.375rem;
+        border: 2px solid transparent;
+        transition: border-color 0.4s ease;
+      }
+
+      .card:hover::before {
+        border-color: #0d6efd;
+      }
+
+      /* Card becomes visible */
+      .card.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      
+      /* Modal custom styles */
+      .modal-content {
+        border: none;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      }
+      
+      .modal-header {
+        border-bottom: 2px solid #f0f0f0;
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      }
+      
+      .modal-title {
+        color: #0d6efd;
+        font-weight: 600;
+      }
+      
+      .modal-body {
+        padding: 2rem;
+        font-size: 1.1rem;
+        line-height: 1.7;
+      }
+      
+      .modal-body blockquote {
+        font-style: italic;
+        color: #555;
+      }
+      
+      /* Typing cursor animation */
+      .typing-cursor::after {
+        content: "|";
+        animation: blink 1s infinite;
+      }
+      
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="team-header text-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold" id="typing-title"></h1>
+        <p class="lead text-muted" id="typing-subtitle"></p>
+      </div>
+    </header>
+
+    <main class="container mb-5">
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 mb-3 text-primary">Keneilwe</h3>
+              <div class="quote-container">
+                <figure>
+                  <blockquote class="blockquote">
+                    <p>
+                      I am a passionate Full Stack Developer who enjoys building
+                      scalable, user-friendly applications from concept to
+                      deployment. I am motivated by solving real-world problems
+                      through clean code, efficient systems, and continuous
+                      learning. I strive to bridge the gap between front-end
+                      experiences and back-end logic to create impactful digital
+                      solutions.
+                    </p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    <cite title="Role">Full Stack Developer</cite>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 mb-3 text-primary">Kgomotso</h3>
+              <div class="quote-container">
+                <figure>
+                  <blockquote class="blockquote">
+                    <p>
+                      Just like flowers in a garden, we grow stronger when we
+                      support one another💮🌸.
+                    </p>
+                    <p>Bloom with purpose, grow with passion 🌸.</p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    <cite title="Source Title">kgomotso</cite>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 mb-3 text-primary">Austen</h3>
+              <div class="quote-container">
+                <figure>
+                  <blockquote class="blockquote">
+                    <p>
+                      In the quiet spaces between heartbeats, I have learned
+                      that the world offers two paths: one of alignment and one
+                      of illusion. To be led is to surrender the ego to a higher
+                      frequency, trusting that the rhythm of the stars and the
+                      pulse of the earth are not accidental, but intentional. It
+                      is a commitment to seeing the divine signature in the
+                      jagged mountain peak and the velvet petal of a flower.
+                    </p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    <cite title="Source Title">Disciple Of Jesus</cite>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h3 class="card-title h5 mb-3 text-primary">Vusumzi</h3>
+              <div class="quote-container">
+                <figure>
+                  <blockquote class="blockquote">
+                    <p>
+                      You still dont have to finish the whole marathon today!!
+                    </p>
+                    <p>learn smart not hard.</p>
+                  </blockquote>
+                  <figcaption class="blockquote-footer">
+                    <cite title="Source Title">Motivational Insights</cite>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Modal HTML -->
+    <div class="modal fade" id="cardModal" tabindex="-1" aria-labelledby="cardModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="cardModalLabel"></h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div id="cardModalContent"></div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      const cards = document.querySelectorAll(".card");
+
+      // Staggered reveal on page load
+      window.addEventListener("load", () => {
+        cards.forEach((card, index) => {
+          setTimeout(() => {
+            card.classList.add("show");
+          }, index * 300);
+        });
+      });
+
+      // Modal functionality
+      const modalElement = document.getElementById("cardModal");
+      const modal = new bootstrap.Modal(modalElement);
+      const modalTitle = document.getElementById("cardModalLabel");
+      const modalContent = document.getElementById("cardModalContent");
+
+      cards.forEach((card) => {
+        card.addEventListener("click", () => {
+          const title = card.querySelector(".card-title").textContent;
+          const content = card.querySelector(".quote-container").innerHTML;
+
+          modalTitle.textContent = title;
+          modalContent.innerHTML = content;
+
+          modal.show();
+        });
+      });
+      
+      // Close modal when clicking outside (optional enhancement)
+      modalElement.addEventListener('click', (event) => {
+        if (event.target === modalElement) {
+          modal.hide();
+        }
+      });
+    </script>
+
+    <script>
+      const titleText = "Hashtag Avengers";
+      const subtitleText = "Never walk alone";
+
+      const titleEl = document.getElementById("typing-title");
+      const subtitleEl = document.getElementById("typing-subtitle");
+
+      let titleIndex = 0;
+      let subtitleIndex = 0;
+
+      function typeTitle() {
+        if (titleIndex < titleText.length) {
+          titleEl.textContent += titleText.charAt(titleIndex);
+          titleEl.classList.add("typing-cursor");
+          titleIndex++;
+          setTimeout(typeTitle, 100);
+        } else {
+          titleEl.classList.remove("typing-cursor");
+          setTimeout(typeSubtitle, 500);
+        }
+      }
+
+      function typeSubtitle() {
+        if (subtitleIndex < subtitleText.length) {
+          subtitleEl.textContent += subtitleText.charAt(subtitleIndex);
+          subtitleEl.classList.add("typing-cursor");
+          subtitleIndex++;
+          setTimeout(typeSubtitle, 80);
+        } else {
+          subtitleEl.classList.remove("typing-cursor");
+        }
+      }
+
+      typeTitle();
+    </script>
+  </body>
+</html>
